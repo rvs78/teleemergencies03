@@ -1,0 +1,297 @@
+// Estacions E3, E4 i E5 · UD2 · El CCE com a centre de telecomunicacions (RA2).
+// Fonts: «Teleemergències · UD2 · Part 1 · Telecomunicacions i telefonia» (DAHbr35zKyU) i «Part 2 · Radiocomunicació i geolocalització» (DAHbr56hjT4).
+
+export const E3 = {
+  id: 'e3', n: 3, ud: 'UD2 · Part 1 · RA2', title: 'Senyals, canals i telefonia', color: '#7A4FD1', icon: 'wave',
+  lead: 'Què viatja (el senyal), per on viatja (el canal), com són les ones, en quina direcció i quina telefonia arriba al CCE.',
+  src: 'UD2 Part 1 (diapositives 6–52)',
+  cards: [
+    { id: 'node', title: 'El CCE, node de telecomunicacions', img: 'p1-cce-node', src: 'UD2 P1 · diap. 6–12',
+      points: [
+        '**Telecomunicacions**: transmissió i recepció a distància de senyals per mitjans elèctrics o electromagnètics.',
+        'Al CCE hi ha **comunicacions interpersonals** (alertant–operador, personal del CCE, equips) i **de dades** (alertes, bases de dades, posicionament, telemetria).',
+        '**Comunicacions d’emergència (UE)**: serveis que permeten a la ciutadania accedir als serveis d’emergència (PSAP): veu, missatges, vídeo, apps accessibles, My112, eCall.',
+        'La comunicació entre el CCE i l’equip sanitari **no** és una comunicació d’emergència segons la UE: és interpersonal interna.',
+      ],
+      tip: ['analogia', 'El CCE és com una estació central de trens: hi arriben i en surten veu, dades i posicions per molts canals alhora.'] },
+    { id: 'senyal', title: 'Senyal analògic i digital', img: 'p1-analogic-digital', src: 'UD2 P1 · diap. 15–19',
+      points: [
+        'El missatge es **codifica** en un senyal, viatja pel **canal** i es **descodifica** en arribar; el que s’hi barreja és **soroll**.',
+        '**Analògic**: varia de forma suau i contínua (ona sinusoidal). El soroll s’afegeix i degrada el so.',
+        '**Digital**: codi binari 0 i 1, canvia a salts (ona quadrada). Es pot regenerar, amplificar i **gravar sense pèrdues**.',
+        'Analògic: telefonia fixa tradicional, ràdio PMR clàssica. Digital: mòbil, TETRA, VoIP.',
+      ],
+      tip: ['compte', 'Digital no vol dir perfecte: amb poca cobertura, una comunicació digital es pot tallar de cop.'] },
+    { id: 'canal', title: 'El canal i els mitjans', img: 'p1-cables', src: 'UD2 P1 · diap. 20–25',
+      points: [
+        'Paràmetres del canal: **amplada de banda** (bits/s), **distorsions i interferències** i **atenuació** (pèrdua d’intensitat amb la distància).',
+        '**Alàmbric**: un cable porta impulsos elèctrics o de llum: **parell trenat** (veu i xarxes locals), **coaxial** (emissores i antenes), **fibra òptica** (llum, banda enorme, immune al soroll elèctric).',
+        '**Inalàmbric**: ones electromagnètiques per l’atmosfera; permet la **mobilitat**, però calen antenes.',
+      ],
+      tip: ['analogia', 'El canal és una autopista: més carrils = més amplada de banda; obres i boira = interferències; com més lluny, més benzina = atenuació.'] },
+    { id: 'ones', title: 'Ones i espectre', img: 'p1-ona', src: 'UD2 P1 · diap. 26–31',
+      points: [
+        'Una ona té **amplitud (a)**, **longitud d’ona (λ)** i **freqüència (f)**, en hertzs (1 MHz = 1.000.000 Hz).',
+        '**c = λ · f**: a **més freqüència, menys longitud d’ona i més energia**.',
+        'Les comunicacions fan servir la zona **menys energètica** de l’espectre: la **radiofreqüència** (3 Hz – 300 GHz).',
+        'L’espectre radioelèctric està regulat: a Espanya, el **CNAF** (Quadre Nacional d’Atribució de Freqüències).',
+      ],
+      tip: ['analogia', 'Com un aparcament amb places assignades: el CNAF dona a cada servei la seva zona i les emergències tenen places reservades.'] },
+    { id: 'dir', title: 'Simplex, dúplex i semidúplex', img: 'p1-direccio', src: 'UD2 P1 · diap. 32–34',
+      points: [
+        '**Simplex**: un sol sentit. Ex.: televisió.',
+        '**Dúplex** (full duplex): dos sentits alhora. Ex.: telèfon.',
+        '**Semidúplex** (half duplex): dos sentits, **per torns**. Ex.: walkie amb PTT.',
+        'Per això a la ràdio cada torn acaba amb una frase de procediment («fi de missatge»).',
+      ],
+      tip: ['compte', 'Analògic/digital és el format del senyal; simplex/dúplex/semidúplex és la direcció. No els barregis.'] },
+    { id: 'tel', title: 'La telefonia', img: 'p1-voip', src: 'UD2 P1 · diap. 37–49',
+      points: [
+        'El telèfon és el canal més utilitzat: a la UE (2019) el **72 %** de les trucades d’emergència es van fer des d’un mòbil.',
+        '**Fixa**: cable; la ubicació surt de la base de dades de l’operador. **Mòbil**: ones fins a l’estació base; de l’1G analògic al 5G de **latència mínima**.',
+        '**VoIP**: la telefonia del CCE, per internet; integrada a la plataforma i usable **des de qualsevol lloc** (evacuació, centre alternatiu).',
+        '**Satèl·lit**: zones remotes i catàstrofes; cal desplegar l’antena i tenir cel lliure.',
+      ],
+      tip: ['consell', 'Compensa el que no veus: frases curtes, preguntes tancades, fes confirmar adreça i telèfon i escolta el que passa de fons.'] },
+  ],
+  goals: {
+    1: 'Recordaràs com són els senyals, els canals, les ones i els tipus de telefonia.',
+    2: 'Classificaràs exemples per tipus de senyal, de telefonia i de cable.',
+    3: 'Experimentaràs amb la freqüència i la direcció del senyal i triaràs la telefonia per a cada situació.',
+  },
+  levels: {
+    1: [
+      { type: 'mcq', items: [
+        { q: 'Quin d’aquests elements és un sistema automàtic de comunicació de dades en cas d’accident de trànsit, segons la UE?', a: ['El sistema eCall instal·lat al vehicle', 'Un avís per megafonia d’alta intensitat', 'Una carta certificada d’alerta sanitària', 'Una trucada telefònica analògica ordinària'],
+          why: 'eCall s’activa sol en un accident greu i envia dades i veu al 112.', ca: '2.1', c: 'node' },
+        { q: 'Durant un incendi, els bombers parlen amb el CCE per walkie. Mentre l’equip parla, el CCE no pot transmetre. Quin tipus de transmissió és?', a: ['Semidúplex', 'Simplex', 'Dúplex', 'Analògica, perquè és veu'],
+          why: 'Dos sentits, però per torns.', no: { 1: 'Simplex és d’un sol sentit (televisió).', 2: 'Dúplex és alhora (telèfon).', 3: 'Analògic/digital és el format, no la direcció.' }, ca: '2.3', c: 'dir' },
+        { q: 'Cal evacuar l’edifici del CCE per una fuita de gas. Quina tecnologia permet seguir atenent trucades des d’una altra ubicació?', a: ['Telefonia VoIP', 'Telefonia fixa', 'Telefonia mòbil 1G', 'Comunicació simplex'],
+          why: 'VoIP funciona per internet: només cal un ordinador i connexió.', ca: '2.3', c: 'tel' },
+        { q: 'Com es mesura habitualment l’amplada de banda d’un canal?', a: ['En bits per segon', 'En hertzs per metre', 'En decibels', 'En metres'],
+          why: 'L’amplada de banda és la quantitat de dades per unitat de temps (bps, Mbps).', ca: '2.1', c: 'canal' },
+        { q: 'Què és la latència?', a: ['El temps que tarda un senyal a ser transmès per una xarxa', 'La pèrdua d’intensitat del senyal amb la distància', 'El nombre de canals d’una banda', 'La potència de l’antena'],
+          why: 'És el «retard» de la videotrucada; el 5G el fa gairebé imperceptible.', no: { 1: 'Això és l’atenuació.' }, ca: '2.1', c: 'tel' },
+        { q: 'Què és el CNAF?', a: ['El Quadre Nacional d’Atribució de Freqüències', 'Un tipus de cable coaxial', 'La xarxa de ràdio dels bombers', 'El centre de comunicacions del 061'],
+          why: 'Reserva bandes de l’espectre per a cada servei, també per a les emergències.', ca: '2.4', c: 'ones' },
+      ] },
+      { type: 'tf', items: [
+        { s: 'La comunicació entre el CCE i l’equip de l’ambulància és una comunicació d’emergència segons la UE.', v: false, why: 'Les comunicacions d’emergència són les que permeten a la ciutadania accedir als serveis d’emergència. La del CCE amb l’equip és interpersonal interna.', ca: '2.1', c: 'node' },
+        { s: 'Com més freqüència té una ona, més llarga és la seva longitud d’ona.', v: false, why: 'Són inversament proporcionals: més freqüència, menys longitud d’ona i més energia.', ca: '2.4', c: 'ones' },
+        { s: 'Un senyal digital es pot gravar sense perdre qualitat.', v: true, why: 'Per això és clau per a l’enregistrament del CCE.', ca: '2.1', c: 'senyal' },
+        { s: 'La fibra òptica transmet impulsos de llum i és immune al soroll elèctric.', v: true, why: 'Té una amplada de banda enorme.', ca: '2.3', c: 'canal' },
+      ] },
+    ],
+    2: [
+      { type: 'classify', title: 'Analògic o digital?', bins: [['ana', 'Analògic'], ['dig', 'Digital']],
+        items: [['Ona sinusoidal contínua', 'ana'], ['Telefonia fixa tradicional', 'ana'], ['Ràdio PMR clàssica', 'ana'], ['Codi binari 0 i 1', 'dig'], ['Telèfon mòbil actual', 'dig'], ['Xarxa TETRA', 'dig'], ['Telefonia VoIP', 'dig']],
+        ca: '2.1', c: 'senyal' },
+      { type: 'classify', title: 'Quin tipus de telefonia?', bins: [['fix', 'Fixa'], ['mob', 'Mòbil'], ['voip', 'VoIP'], ['sat', 'Satèl·lit']],
+        items: [['La ubicació surt de l’adreça postal del número', 'fix'], ['Xarxa de cable entre terminals fixos', 'fix'], ['Ones fins a l’estació base més propera', 'mob'], ['El 72 % de les trucades al 112 a la UE', 'mob'], ['Lloc de l’operador integrat a la plataforma', 'voip'], ['Trucades internes gratuïtes entre terminals', 'voip'], ['Antena plegable i cel lliure', 'sat'], ['Grans catàstrofes amb xarxes caigudes', 'sat']],
+        ca: '2.3', c: 'tel' },
+      { type: 'match', title: 'Relaciona cada cable amb el seu ús', pairs: [['Parell trenat', 'Fils de coure: veu i xarxes locals del CCE'], ['Coaxial', 'Conductor i malla: connecta emissores i antenes'], ['Fibra òptica', 'Impulsos de llum: banda enorme']], ca: '2.3', c: 'canal' },
+      { type: 'order', title: 'Ordena les generacions de telefonia mòbil', steps: ['1G · analògic, només veu', '2G · digital: veu i SMS', '3G · internet i xarxes socials', '4G · vídeo i geolocalització', '5G · latència mínima i internet de les coses'], ca: '2.3', c: 'tel' },
+      { type: 'order', title: 'Ordena el camí d’una comunicació', steps: ['Missatge (veu, dades)', 'Codificador', 'Canal', 'Descodificador', 'Receptor'], ca: '2.1', c: 'senyal' },
+    ],
+    3: [
+      { type: 'wavelab', title: 'Laboratori d’ones', ca: '2.4', c: 'ones',
+        goals: [
+          { q: 'Ajusta la freqüència perquè la longitud d’ona sigui més gran de 5 m.', test: 'lambda>5', why: 'λ = c / f: per allargar l’ona cal baixar la freqüència (per sota de 60 MHz).' },
+          { q: 'Ara puja la freqüència per sobre de 800 MHz. Fixa’t en què passa amb λ i amb l’energia.', test: 'f>=800', why: 'A més freqüència, menys longitud d’ona i més energia.' },
+        ],
+        after: [
+          { q: 'Si doblem la freqüència d’una ona, la seva longitud d’ona…', a: ['es redueix a la meitat', 'es duplica', 'no canvia', 'es multiplica per quatre'], why: 'c = λ · f és constant: si f es duplica, λ es divideix per dos.', ca: '2.4', c: 'ones' },
+        ] },
+      { type: 'duplex', title: 'Quina direcció del senyal?', ca: '2.3', c: 'dir',
+        cases: [['Una emissora de televisió emet el telenotícies', 'simplex'], ['L’alertant parla amb l’operador del 112 pel mòbil', 'duplex'], ['CECOS parla amb la Bravo 727 per la ràdio TETRA amb PTT', 'semi'], ['Dos companys practiquen amb el Midland XT50', 'semi'], ['Una videotrucada amb la llengua de signes', 'duplex']] },
+      { type: 'mcq', items: [
+        { q: 'Un club de muntanya fa una travessa per una zona sense cobertura mòbil. Quina telefonia ha de portar?', a: ['Telèfon per satèl·lit', 'Telèfon fix', 'Telèfon VoIP', 'Mòbil 2G'], why: 'Es connecta directament a un satèl·lit, sense xarxa mòbil.', ca: '2.3', c: 'tel' },
+        { q: 'Un excursionista truca al 112 des d’un barranc estret i el telèfon satel·litari no troba senyal. Per què?', a: ['El satèl·lit ha de «veure» el telèfon: cal cel lliure', 'Els satèl·lits no funcionen de dia', 'Cal tenir cobertura 5G', 'Els telèfons satel·litaris són dúplex'], why: 'Dins d’edificis o barrancs estrets es pot quedar sense senyal.', ca: '2.2', c: 'tel' },
+      ] },
+    ],
+  },
+};
+
+export const E4 = {
+  id: 'e4', n: 4, ud: 'UD2 · Part 2 · RA2', title: 'Ràdio i llenguatge radiofònic', color: '#C2410C', icon: 'radio',
+  lead: 'L’estació de ràdio, TETRA i l’EMBARCAT, el walkie i el PTT, el protocol del canal i els codis per lletrejar i abreujar.',
+  src: 'UD2 Part 2 · apartat 2.3 (diapositives 3–45)',
+  cards: [
+    { id: 'radio', title: 'La ràdio, l’eina del TES', img: 'p2-tes-radio', src: 'UD2 P2 · diap. 3–5',
+      points: [
+        '**Radiocomunicació**: comunicació a través d’ones de ràdio o hertzianes.',
+        'Contacte constant amb el CCE, comunicació de grup i **semidúplex amb PTT**.',
+        'Avantatges: senzilla, econòmica, sense suport fix. Inconvenients: abast limitat, es pot saturar, **menys confidencial**.',
+      ],
+      tip: ['compte', 'El canal és compartit: no diguis mai el nom ni dades que identifiquin el pacient; només edat, sexe i el mínim imprescindible.'] },
+    { id: 'estacio', title: 'L’estació de ràdio i la modulació', img: 'p2-estacio', src: 'UD2 P2 · diap. 6–11',
+      points: [
+        'Capta el missatge (senyal modulador) → genera la **portadora** del canal → la **modula** → l’**antena** l’emet.',
+        '**AM** varia l’amplitud; **FM** varia la freqüència (en digital, ASK i FSK).',
+        'Elements: **radiotransmissor**, **línia de transmissió** (sovint coaxial), **antena** i **font d’alimentació**.',
+        'Equips de freqüència fixa (4 a 10 canals memoritzats) o multifreqüència (per escombratge).',
+      ],
+      tip: ['consell', 'Camí del senyal: transmissor → línia → antena. Si falla un sol element, no hi ha comunicació.'] },
+    { id: 'abast', title: 'Abast, repetidors i tipus d’estació', img: 'p2-repetidor', src: 'UD2 P2 · diap. 12–15',
+      points: [
+        'L’abast depèn de l’antena, la freqüència i la intensitat, la sensibilitat del receptor i els obstacles.',
+        '**Repetidors** terrestres en punts elevats (salven muntanyes i edificis) o per satèl·lit (més cobertura).',
+        '**Fixa (base)**: CCE, xarxa elèctrica, el **màxim abast**. **Mòbil**: vehicle, bateries del vehicle, abast mitjà. **Portàtil**: la porta el personal, bateria pròpia, el menor abast.',
+      ],
+      tip: ['compte', 'Si un repetidor cau (avaria, incendi, sense bateria), una zona sencera es pot quedar sense cobertura.'] },
+    { id: 'tetra', title: 'TETRA, RESCAT i l’EMBARCAT', img: 'p2-embarcat', src: 'UD2 P2 · diap. 8–9 i 16–21',
+      points: [
+        '**TETRA**: ràdio digital xifrada, trucades de grup, localització integrada i prioritats. A Catalunya: **xarxa RESCAT**.',
+        'L’**EMBARCAT** és l’ordinador de l’ambulància: gestió de l’incident a la pantalla, navegació, **botons d’estat** (mobilitzat, assistència, transport, arribada hospital, transferit) i integració amb SITREM.',
+        'Connectat amb TETRA (crític), dades 4G/5G (informe clínic ECE) i GPS (envia la posició al CECOS cada pocs segons).',
+      ],
+      tip: ['analogia', 'Com un mòbil amb dues SIM: si una xarxa falla, l’altra manté l’ambulància connectada.'] },
+    { id: 'walkie', title: 'El walkie i el PTT', img: 'p2-midland', src: 'UD2 P2 · diap. 22–25',
+      points: [
+        'Controls: **PWR/volum**, **Mode**, **selector de canals**, **squelch** (elimina el soroll de fons), **PTT** (activa el micròfon) i **clarificador**.',
+        'Pantalla: **RX** rebent · **TX** transmetent · NB anul·lador de soroll · ATT atenuador · LOCK bloqueig.',
+        '**PTT en 4 temps**: prem i mantén → espera 2 s → parla clar a 3–5 cm → espera 1 s i deixa anar.',
+        'El **Midland XT50** de l’aula és **PMR446** (lliure, curt abast): serveix per assajar; al servei es fa servir RESCAT.',
+      ],
+      tip: ['consell', 'En començar el torn, comprova la bateria i el canal; en acabar, retorna l’emissora carregada.'] },
+    { id: 'llengua', title: 'Protocol i llenguatge radiofònic', img: 'p2-fitxa-sem', src: 'UD2 P2 · diap. 26–37',
+      points: [
+        'Cal conèixer el **canal** i l’**indicatiu**. Comunicació **oberta** (tot el canal) o **tancada** (un indicatiu).',
+        'Inici: indicatiu del destinatari i el teu («EKO-ALFA 01 de CECOS») · durant: deixa clar quan parla l’altre · final: dona la transmissió per acabada.',
+        'Concís, inequívoc i oportú · les **4 C**: claredat, concisió, correcció i cortesia.',
+        'Codis: **frases de procediment**, lletreig **ICAO/INTERCO**, **codi Q**, **codi 10**, **codi RS** (R claredat, S intensitat; «R5 S5» és l’ideal).',
+      ],
+      tip: ['consell', 'Obre la fitxa de codis (botó Codis) per repassar frases, Q, 10 i RS.'] },
+  ],
+  goals: {
+    1: 'Recordaràs les parts d’una estació de ràdio, els controls del walkie i les normes del canal.',
+    2: 'Relacionaràs frases de procediment i codis Q i 10 amb el seu significat.',
+    3: 'Faràs una prova de ràdio, ordenaràs una comunicació i lletrejaràs en INTERCO.',
+  },
+  levels: {
+    1: [
+      { type: 'mcq', items: [
+        { q: 'Una emissora et respon a la prova de ràdio amb «R5 S1». Què et diu?', a: ['Que t’entén perfectament, però el senyal és molt feble', 'Que no t’entén i el senyal és fort', 'Que és al canal 5, unitat 1', 'Que ha rebut el missatge i el complirà'],
+          why: 'R5: claredat màxima. S1: intensitat mínima. Pots apropar-te a un punt més alt o revisar l’antena.', ca: '2.7', c: 'llengua' },
+        { q: 'Què vol dir «WILCO»?', a: ['He rebut el seu missatge i el compliré', 'He rebut la seva última transmissió', 'Repeteixi tota la transmissió', 'Final del missatge; s’espera resposta'],
+          why: 'ROGER és només «rebut»; WILCO afegeix que es complirà.', ca: '2.5', c: 'llengua' },
+        { q: 'Quin element converteix el senyal elèctric en ones (i a l’inrevés)?', a: ['L’antena', 'La font d’alimentació', 'El selector de canals', 'L’squelch'], why: 'L’antena és l’últim element del camí del senyal.', ca: '2.4', c: 'estacio' },
+        { q: 'Quina estació de ràdio té més abast?', a: ['La fixa (base), com la del CCE', 'La portàtil', 'La mòbil del vehicle', 'Totes igual'], why: 'S’alimenta de la xarxa elèctrica i té el màxim abast.', ca: '2.4', c: 'abast' },
+        { q: 'Com es diu la xarxa TETRA dels cossos d’emergència a Catalunya?', a: ['RESCAT', 'SITREM', 'EMBARCAT', 'PMR446'], why: 'SITREM és el sistema de gestió de la Generalitat; EMBARCAT, l’ordinador de l’ambulància; PMR446, walkies d’ús lliure.', ca: '2.4', c: 'tetra' },
+        { q: 'Una unitat entra en un túnel llarg i perd la ràdio, el mòbil i l’AVL. Quin fenomen ho explica?', a: ['L’atenuació: el formigó i la roca bloquegen les ones', 'La latència del 5G', 'La modulació en FM', 'El soroll de l’squelch'], why: 'Els túnels moderns fan servir repetidors o cable radiant per mantenir la cobertura.', ca: '2.2', c: 'abast' },
+      ] },
+      { type: 'tf', items: [
+        { s: 'El Midland XT50 de l’aula és un terminal TETRA.', v: false, why: 'És un walkie PMR446 d’ús lliure: serveix per assajar el procediment.', ca: '2.4', c: 'walkie' },
+        { s: 'L’squelch elimina el soroll de fons permanent.', v: true, why: 'És un dels controls bàsics del walkie.', ca: '2.4', c: 'walkie' },
+        { s: 'Per ràdio es pot dir el nom complet del pacient si el CECOS ho necessita.', v: false, why: 'El canal no és confidencial: només edat, sexe i el mínim imprescindible.', ca: '2.7', c: 'radio' },
+        { s: '«FI DE TRANSMISSIÓ» vol dir que no s’espera resposta.', v: true, why: '«FI DE MISSATGE» sí que espera resposta.', ca: '2.5', c: 'llengua' },
+      ] },
+    ],
+    2: [
+      { type: 'match', title: 'Relaciona les frases de procediment', pairs: [['ROGER', 'He rebut la seva última transmissió'], ['WILCO', 'He rebut el seu missatge i el compliré'], ['REPETEIXI', 'Repeteixi tota la transmissió'], ['TALL', 'Interrompo per transmetre un missatge urgent'], ['CANCEL·LI', 'Anul·li el missatge transmès abans'], ['SILENCI', 'Interrompin tota transmissió']], ca: '2.5', c: 'llengua' },
+      { type: 'match', title: 'Codi Q i codi 10', pairs: [['QTH', 'Quina és la seva ubicació?'], ['QRZ', 'Qui em crida?'], ['QRT', 'Deixi de transmetre'], ['QRK', 'Són intel·ligibles els meus senyals?'], ['10-4', 'OK, missatge rebut'], ['10-9', 'Repetir missatge'], ['10-20', 'Posició i coordenades'], ['10-42', 'Accident de trànsit']], ca: '2.5', c: 'llengua' },
+      { type: 'classify', title: 'Quin tipus d’estació?', bins: [['fix', 'Fixa (base)'], ['mob', 'Mòbil'], ['por', 'Portàtil']],
+        items: [['Consola de ràdio del CECOS', 'fix'], ['S’alimenta de la xarxa elèctrica', 'fix'], ['Emissora TETRA de l’ambulància', 'mob'], ['Bateries del vehicle', 'mob'], ['Walkie que porta el TES', 'por'], ['El menor abast', 'por']], ca: '2.4', c: 'abast' },
+      { type: 'order', title: 'El PTT en 4 temps', steps: ['Prem fort el PTT i mantén-lo premut', 'Espera 2 segons abans de parlar', 'Parla clar, a 3–5 cm del micròfon', 'Espera 1 segon i deixa anar per escoltar'], ca: '2.7', c: 'walkie' },
+      { type: 'classify', title: 'Quina de les 4 C falla?', bins: [['cla', 'Claredat'], ['con', 'Concisió'], ['cor', 'Correcció'], ['cort', 'Cortesia']],
+        items: [['Parla cridant i molt de pressa', 'cla'], ['«Emmm, potser, crec que…»', 'con'], ['Fa servir argot en lloc de l’alfabet INTERCO', 'cor'], ['Respon de males maneres al CECOS', 'cort']], ca: '2.7', c: 'llengua' },
+    ],
+    3: [
+      { type: 'radiocheck', title: 'Prova de ràdio', ca: '2.7', c: 'llengua',
+        checks: [
+          { audio: 'c3-3', noise: 0.02, gain: 1, r: 5, s: 5, desc: 'La veu arriba neta i forta.' },
+          { audio: 'c3-4', noise: 0.25, gain: 1, r: 3, s: 4, desc: 'Se sent fort, però amb molt de soroll: costa d’entendre.' },
+          { audio: 'c3-6', noise: 0.03, gain: 0.18, r: 5, s: 1, desc: 'S’entén tot, però el senyal amb prou feines es percep.' },
+        ] },
+      { type: 'order', title: 'Ordena aquesta comunicació real', steps: ['CCE: Base Central per a Alfa-12. Missatge.', 'Alfa-12: Alfa-12 escolta. Endavant, Base Central.', 'CCE: Activació: dona caiguda en corriol, quilòmetre 4 de la pista del Turó. Posició enviada a la tauleta. Fi de missatge.', 'Alfa-12: Wilco. Sortim. Hora estimada d’arribada, vint minuts. Fi de missatge.', 'CCE: Roger, Alfa-12. Fi de transmissió.'],
+        note: 'Cada torn acaba amb «fi de missatge» fins que el CCE tanca amb «fi de transmissió».', ca: '2.7', c: 'llengua' },
+      { type: 'spell', title: 'Lletreja en INTERCO', words: ['REUS', 'VIC', 'SEM', 'GIRONA'], ca: '2.7', c: 'llengua' },
+    ],
+  },
+};
+
+export const E5 = {
+  id: 'e5', n: 5, ud: 'UD2 · Part 2 · RA2', title: 'Geolocalització', color: '#0A7F57', icon: 'pin',
+  lead: 'On és qui demana ajuda i on són els recursos: GPS i Galileo, AVL, AML, eCall i My112 sobre el SIG del CCE.',
+  src: 'UD2 Part 2 · apartat 2.4 (diapositives 46–63)',
+  cards: [
+    { id: 'sat', title: 'Satèl·lits que diuen on ets', img: 'p2-gps', src: 'UD2 P2 · diap. 46–49',
+      points: [
+        'Els satèl·lits emeten senyals amb l’**hora exacta**; el **receptor calcula** la seva posició amb diversos satèl·lits.',
+        'Una altra xarxa (SMS de dades, dades mòbils) envia la posició al CCE, que la mostra al **SIG**.',
+        '**GPS**: el més utilitzat, dels EUA. **Galileo**: de la Unió Europea i **civil**.',
+      ],
+      tip: ['compte', 'El satèl·lit no sap on ets: és el teu dispositiu qui calcula la posició.'] },
+    { id: 'indoor', title: 'Per què el GPS falla a dins', img: 'p2-trilateracio', src: 'UD2 P2 · diap. 50',
+      points: [
+        'El senyal arriba **molt feble**: ve de més de 20.000 km.',
+        'Sostres, parets, formigó i túnels el bloquegen o el fan rebotar.',
+        'Solució: **combinar GPS amb wifi i antenes de mòbil**.',
+      ],
+      tip: ['analogia', 'És com escoltar algú que xiuxiueja des de l’altra banda d’un camp de futbol… estant dins d’un garatge.'] },
+    { id: 'avl', title: 'AVL: la flota en temps real', img: 'p2-avl-sala', src: 'UD2 P2 · diap. 51–53',
+      points: [
+        '**AVL** (localització automàtica de vehicles) ubica els **recursos**: cada vehicle sobre el mapa del SIG.',
+        'Permet **activar el més proper**, seguir el recorregut i estimar quan arribarà.',
+        'Mostra l’estat de cada recurs (disponible, ocupat, en ruta) i l’**hora de l’última posició**.',
+      ],
+      tip: ['consell', 'Truc: AVL porta una V de «Vehicle». El mapa és una foto del moment: mira sempre l’hora de l’última actualització.'] },
+    { id: 'aml', title: 'AML: el mòbil diu on és', img: 'p2-aml', src: 'UD2 P2 · diap. 54',
+      points: [
+        '**Abans**: es triangulaven les antenes que cursaven la trucada → s’obtenia una **zona**, no una posició exacta.',
+        '**Ara (UE)**: en trucar al 112, el mòbil activa GPS i wifi i envia un **SMS de dades** amb la posició, **sense que l’alertant faci res**.',
+      ],
+      tip: ['compte', 'Contrasta-la igualment amb l’alertant: pot haver-hi marge d’error.'] },
+    { id: 'ecall', title: 'eCall: el cotxe que demana ajuda', img: 'p2-ecall-boto', src: 'UD2 P2 · diap. 55–56',
+      points: [
+        'S’activa **sol** en un accident greu o **manualment** amb el botó SOS.',
+        'Truca **gratis al 112 més proper**: veu i dades alhora.',
+        'Envia **ubicació, hora, identificació i direcció** del vehicle.',
+      ],
+      tip: ['consell', 'Si un alertant diu que «el cotxe ja ha trucat», pot ser una trucada eCall: confirma-ho.'] },
+    { id: 'apps', title: 'My112 i el quadre resum', img: 'p2-my112', src: 'UD2 P2 · diap. 57–59',
+      points: [
+        '**My112**: un botó truca al 112 i alhora envia la posició calculada pel mòbil (Catalunya, Balears, Madrid, Navarra, Cantàbria…). Hi ha apps pròpies en altres comunitats.',
+        '**Què localitza cada sistema**: AVL → vehicles de la flota · AML → mòbil que truca · My112 → mòbil amb l’app · eCall → vehicle accidentat · Fix → adreça de la base de dades de l’operador.',
+      ],
+      tip: ['compte', 'Per provar l’app a classe, mai premis el botó d’emergència: et connectaria amb el 112 real.'] },
+  ],
+  goals: {
+    1: 'Recordaràs com funcionen els satèl·lits i què fa cada sistema de posicionament.',
+    2: 'Classificaràs els sistemes segons si ubiquen recursos o alertants.',
+    3: 'Faràs servir el SIG del CCE per triar el sistema i activar la unitat més propera.',
+  },
+  levels: {
+    1: [
+      { type: 'mcq', items: [
+        { q: 'Al mapa del CCE es veuen totes les unitats i s’activa la més propera. Quin sistema ho fa possible?', a: ['AVL', 'AML', 'eCall', 'My112'], why: 'L’AVL ubica els recursos; AML, eCall i My112 ubiquen l’alertant.', ca: '1.6', c: 'avl' },
+        { q: 'Per què el GPS funciona malament dins d’un edifici?', a: ['El senyal arriba molt feble i les parets el bloquegen', 'Els satèl·lits no poden veure els edificis', 'El GPS només funciona en vehicles', 'Cal pagar una subscripció'], why: 'Ve de més de 20.000 km; es combina amb wifi i antenes de mòbil.', ca: '2.2', c: 'indoor' },
+        { q: 'Quines dades envia l’eCall?', a: ['Ubicació, hora, identificació i direcció del vehicle', 'Només una alarma sonora', 'L’historial clínic dels ocupants', 'La velocitat màxima del cotxe'], why: 'A més, obre un canal de veu amb el 112 més proper.', ca: '1.6', c: 'ecall' },
+        { q: 'Com es localitza una trucada des d’un telèfon fix?', a: ['Amb l’adreça de la base de dades de l’operador', 'Per AVL', 'Per triangulació de satèl·lits', 'Amb l’eCall'], why: 'Cada número fix té una adreça postal registrada.', ca: '1.6', c: 'apps' },
+      ] },
+      { type: 'tf', items: [
+        { s: 'El satèl·lit sap on ets i ho envia al CCE.', v: false, why: 'És el dispositiu qui calcula la posició; una altra xarxa l’envia al CCE.', ca: '1.6', c: 'sat' },
+        { s: 'Galileo és el sistema de la Unió Europea i és civil.', v: true, why: 'No depèn de cap exèrcit; el GPS és dels EUA.', ca: '1.6', c: 'sat' },
+        { s: 'Amb l’AML, l’alertant ha de prémer un botó per enviar la posició.', v: false, why: 'L’AML és automàtica: el mòbil envia la posició en trucar al 112.', ca: '1.6', c: 'aml' },
+        { s: 'Al mapa d’AVL cal mirar l’hora de l’última posició de cada unitat.', v: true, why: 'El mapa és una foto del moment.', ca: '1.6', c: 'avl' },
+      ] },
+    ],
+    2: [
+      { type: 'classify', title: 'Què ubica cada sistema?', bins: [['rec', 'Els recursos (la flota)'], ['ale', 'Qui demana ajuda']],
+        items: [['AVL', 'rec'], ['Posició de l’EMBARCAT cada pocs segons', 'rec'], ['AML', 'ale'], ['My112', 'ale'], ['eCall', 'ale'], ['Base de dades del telèfon fix', 'ale']], ca: '1.6', c: 'apps' },
+      { type: 'match', title: 'Com ho fa cada sistema?', pairs: [['AVL', 'Receptor GPS al vehicle → SIG'], ['AML', 'SMS de dades automàtic'], ['My112', 'Trucada + posició amb l’app'], ['eCall', 'Trucada i dades automàtiques del vehicle'], ['Fix', 'Base de dades de l’operador']], ca: '1.6', c: 'apps' },
+      { type: 'order', title: 'Ordena el que passa amb l’AML', steps: ['L’alertant truca al 112', 'El mòbil activa el GPS i el wifi', 'Envia un SMS de dades amb la posició', 'La posició apareix al mapa del CCE'], ca: '1.6', c: 'aml' },
+    ],
+    3: [
+      { type: 'sig', title: 'El SIG del CCE', ca: '1.6', c: 'avl',
+        rounds: [
+          { incident: [62, 40], units: [{ id: 'B-212', at: [40, 30], st: 'disp', upd: 8 }, { id: 'B-305', at: [70, 52], st: 'ocupat', upd: 5 }, { id: 'B-118', at: [55, 75], st: 'disp', upd: 12 }, { id: 'B-410', at: [85, 20], st: 'disp', upd: 9 }],
+            answer: 'B-212', why: 'B-305 és més a prop, però està ocupada. Entre les disponibles, B-212 és la més propera.' },
+          { incident: [30, 60], units: [{ id: 'B-212', at: [34, 52], st: 'disp', upd: 900 }, { id: 'B-118', at: [20, 75], st: 'disp', upd: 6 }, { id: 'B-410', at: [60, 30], st: 'disp', upd: 7 }],
+            answer: 'B-118', why: 'La posició de B-212 té 15 minuts: no és fiable. B-118 està disponible, a prop i amb posició recent.' },
+        ] },
+      { type: 'classify', title: 'Quin sistema t’ajuda en cada cas?', bins: [['avl', 'AVL'], ['aml', 'AML'], ['my', 'My112'], ['ecall', 'eCall'], ['fix', 'Fix']],
+        items: [['Una excursionista prem el botó de l’app i truca', 'my'], ['Un cotxe bolca i truca sol al 112', 'ecall'], ['Un home truca des del telèfon de casa', 'fix'], ['Una noia truca amb el mòbil i no sap on és', 'aml'], ['Cal saber quina ambulància és més a prop', 'avl']], ca: '1.6', c: 'apps' },
+    ],
+  },
+};

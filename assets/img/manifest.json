@@ -1,0 +1,422 @@
+{
+ "hero-torn": {
+  "alt": "Sala de coordinació del 112 amb una operadora atenent una trucada i el mapa de Catalunya a la pantalla gran",
+  "src": "Torn 112",
+  "ai": true
+ },
+ "hero": {
+  "alt": "Equip d’emergències sanitàries amb ràdio al costat d’una ambulància",
+  "src": "Codi 3",
+  "ai": true
+ },
+ "inc1": {
+  "alt": "Home gran assegut a terra a la cuina de casa després d’una caiguda, amb la seva filla al costat trucant",
+  "src": "Torn 112",
+  "ai": true
+ },
+ "inc4": {
+  "alt": "Cotxe bolcat a la calçada d’una autovia, amb un altre turisme aturat al voral i un testimoni trucant des de la tanca",
+  "src": "Torn 112",
+  "ai": true
+ },
+ "p1-112-ue": {
+  "alt": "Logotip del 112 europeu amb les estrelles de la UE",
+  "src": "UD2 P1",
+  "ai": false
+ },
+ "p1-accident": {
+  "alt": "Accident de trànsit nocturn i operadora seguint-lo en pantalla",
+  "src": "UD2 P1",
+  "ai": true
+ },
+ "p1-ambulancia-ones": {
+  "alt": "Ambulància a la ciutat amb ones de ràdio que en surten",
+  "src": "UD2 P1",
+  "ai": true
+ },
+ "p1-analogic-digital": {
+  "alt": "Gràfic: senyal analògic sinusoidal i senyal digital quadrat",
+  "src": "UD2 P1",
+  "ai": false
+ },
+ "p1-app": {
+  "alt": "Persona fent servir una app d’emergències al mòbil",
+  "src": "UD2 P1",
+  "ai": true
+ },
+ "p1-cables": {
+  "alt": "Cable de parell trenat, coaxial i fibra òptica sobre una taula",
+  "src": "UD2 P1",
+  "ai": true
+ },
+ "p1-cce-node": {
+  "alt": "Esquema: el CCE al centre connectat amb trucades, ràdio, posició i dades",
+  "src": "UD2 P1",
+  "ai": false
+ },
+ "p1-comunicacio": {
+  "alt": "Esquema: missatge, codificador, canal amb soroll, descodificador i receptor",
+  "src": "UD2 P1",
+  "ai": false
+ },
+ "p1-direccio": {
+  "alt": "Esquema de transmissió simplex, dúplex i semidúplex",
+  "src": "UD2 P1",
+  "ai": false
+ },
+ "p1-ecall": {
+  "alt": "Interior d’un cotxe accidentat amb el botó eCall encès",
+  "src": "UD2 P1",
+  "ai": true
+ },
+ "p1-espectre": {
+  "alt": "Espectre electromagnètic de la ràdio als raigs gamma",
+  "src": "UD2 P1",
+  "ai": false
+ },
+ "p1-excursionista": {
+  "alt": "Excursionista asseguda en un corriol de muntanya trucant amb el mòbil",
+  "src": "UD2 P1",
+  "ai": true
+ },
+ "p1-fibra": {
+  "alt": "Feix de fibres òptiques amb llum",
+  "src": "UD2 P1",
+  "ai": true
+ },
+ "p1-frequencia": {
+  "alt": "Dues ones: baixa freqüència amb λ llarga i alta freqüència amb λ curta",
+  "src": "UD2 P1",
+  "ai": false
+ },
+ "p1-mapa": {
+  "alt": "Mapa conceptual de les telecomunicacions del CCE",
+  "src": "UD2 P1",
+  "ai": false
+ },
+ "p1-my112": {
+  "alt": "Cartell de l’app My112",
+  "src": "UD2 P1",
+  "ai": false
+ },
+ "p1-ona": {
+  "alt": "Esquema d’una ona amb la cresta, la vall, l’amplitud i la longitud d’ona",
+  "src": "UD2 P1",
+  "ai": false
+ },
+ "p1-operadora": {
+  "alt": "Operadora amb auriculars davant de diverses pantalles",
+  "src": "UD2 P1",
+  "ai": true
+ },
+ "p1-satellit": {
+  "alt": "Alpinista a la muntanya nevada amb un telèfon satel·litari",
+  "src": "UD2 P1",
+  "ai": true
+ },
+ "p1-telemetria": {
+  "alt": "Pantalla amb constants vitals transmeses des d’una ambulància",
+  "src": "UD2 P1",
+  "ai": true
+ },
+ "p1-torre": {
+  "alt": "Torre de telefonia mòbil sobre un poble de muntanya",
+  "src": "UD2 P1",
+  "ai": true
+ },
+ "p1-voip": {
+  "alt": "Operadora d’un CCE amb auricular i telèfon de programari a l’ordinador",
+  "src": "UD2 P1",
+  "ai": true
+ },
+ "p2-am-fm": {
+  "alt": "Gràfic de les modulacions AM i FM sobre una portadora",
+  "src": "UD2 P2",
+  "ai": false
+ },
+ "p2-aml": {
+  "alt": "Esquema de l’AML: trucada, GPS i wifi, SMS de dades i posició al CCE",
+  "src": "UD2 P2",
+  "ai": false
+ },
+ "p2-avl-mapa": {
+  "alt": "Esquema d’un mapa AVL amb la unitat més propera a l’incident",
+  "src": "UD2 P2",
+  "ai": false
+ },
+ "p2-avl-sala": {
+  "alt": "Operador davant d’un mapa amb la flota d’ambulàncies",
+  "src": "UD2 P2",
+  "ai": true
+ },
+ "p2-ecall-boto": {
+  "alt": "Conductor prement el botó SOS del sostre del cotxe",
+  "src": "UD2 P2",
+  "ai": true
+ },
+ "p2-ecall": {
+  "alt": "Esquema de l’eCall: cotxe accidentat que envia veu i dades al 112",
+  "src": "UD2 P2",
+  "ai": false
+ },
+ "p2-embarcat-pantalla": {
+  "alt": "Captura de la pantalla de dades de l’incident de l’EMBARCAT",
+  "src": "UD2 P2",
+  "ai": false
+ },
+ "p2-embarcat-xarxes": {
+  "alt": "Esquema de l’EMBARCAT connectat per TETRA, dades mòbils i GPS",
+  "src": "UD2 P2",
+  "ai": false
+ },
+ "p2-embarcat": {
+  "alt": "Pantalla de l’ordinador EMBARCAT al tauler d’una ambulància",
+  "src": "UD2 P2",
+  "ai": true
+ },
+ "p2-estacio-fixa": {
+  "alt": "Consola de ràdio fixa d’un CCE amb micròfon de taula",
+  "src": "UD2 P2",
+  "ai": true
+ },
+ "p2-estacio-mobil": {
+  "alt": "Emissora mòbil instal·lada en una ambulància",
+  "src": "UD2 P2",
+  "ai": true
+ },
+ "p2-estacio": {
+  "alt": "Esquema dels passos d’una estació de ràdio: transductor, oscil·lador, modulador, amplificador i antena",
+  "src": "UD2 P2",
+  "ai": false
+ },
+ "p2-estats": {
+  "alt": "Cicle dels estats del vehicle: mobilitzat, assistència, transport, arribada hospital i transferit",
+  "src": "UD2 P2",
+  "ai": false
+ },
+ "p2-fitxa-sem": {
+  "alt": "Fitxa del SEM amb el codi INTERCO i el codi 3",
+  "src": "UD2 P2 · SEM",
+  "ai": false
+ },
+ "p2-flota": {
+  "alt": "Graella del joc Enfonsar la flota amb coordenades INTERCO",
+  "src": "UD2 P2",
+  "ai": false
+ },
+ "p2-gps": {
+  "alt": "Satèl·lit de navegació en òrbita sobre la Terra",
+  "src": "UD2 P2",
+  "ai": true
+ },
+ "p2-mapa": {
+  "alt": "Mapa conceptual de la unitat 2",
+  "src": "UD2 P2",
+  "ai": false
+ },
+ "p2-midland-parts": {
+  "alt": "Esquema de les parts del walkie Midland XT50",
+  "src": "UD2 P2 · Midland",
+  "ai": false
+ },
+ "p2-midland": {
+  "alt": "Dos walkies Midland XT50",
+  "src": "UD2 P2 · Midland",
+  "ai": false
+ },
+ "p2-my112": {
+  "alt": "Persona al carrer prement el botó d’emergència de l’app My112",
+  "src": "UD2 P2",
+  "ai": true
+ },
+ "p2-repetidor-esquema": {
+  "alt": "Esquema d’un repetidor terrestre que salva una muntanya",
+  "src": "UD2 P2",
+  "ai": false
+ },
+ "p2-repetidor": {
+  "alt": "Repetidor de muntanya amb antenes i plaques solars",
+  "src": "UD2 P2",
+  "ai": true
+ },
+ "p2-rosco": {
+  "alt": "Rosco del codi INTERCO amb les lletres de la A a la Z",
+  "src": "UD2 P2",
+  "ai": true
+ },
+ "p2-tes-radio": {
+  "alt": "Tècnica en emergències parlant per ràdio al costat d’una ambulància",
+  "src": "UD2 P2",
+  "ai": true
+ },
+ "p2-tetra": {
+  "alt": "Terminals TETRA portàtils i de vehicle",
+  "src": "UD2 P2",
+  "ai": true
+ },
+ "p2-trilateracio": {
+  "alt": "Esquema de la posició calculada amb quatre satèl·lits",
+  "src": "UD2 P2",
+  "ai": false
+ },
+ "p2-tunel": {
+  "alt": "Ambulància a l’entrada d’un túnel de muntanya",
+  "src": "UD2 P2",
+  "ai": true
+ },
+ "p2-walkie": {
+  "alt": "Esquema d’un walkie amb el PTT, el selector de canals i la pantalla",
+  "src": "UD2 P2",
+  "ai": false
+ },
+ "s3-18": {
+  "alt": "Cotxe bolcat amb una conductora atrapada i un camió de bombers arribant",
+  "src": "Codi 3",
+  "ai": true
+ },
+ "s3-23": {
+  "alt": "Col·lisió entre un camió de repartiment i un turisme en una ronda",
+  "src": "Codi 3",
+  "ai": true
+ },
+ "s3-29": {
+  "alt": "Home gran assegut a la vorera després d’una caiguda",
+  "src": "Codi 3",
+  "ai": true
+ },
+ "s3-3": {
+  "alt": "Equip revisant el material de l’ambulància a la base",
+  "src": "Codi 3",
+  "ai": true
+ },
+ "s3-30": {
+  "alt": "Dona amb dolor al pit al sofà mentre li col·loquen elèctrodes",
+  "src": "Codi 3",
+  "ai": true
+ },
+ "s3-32": {
+  "alt": "Jove estirat de costat al parc mentre un tècnic li revisa la via aèria",
+  "src": "Codi 3",
+  "ai": true
+ },
+ "s3-35": {
+  "alt": "Ambulància sortint de la base amb els llums encesos",
+  "src": "Codi 3",
+  "ai": true
+ },
+ "s3-4": {
+  "alt": "Ambulància aturada davant d’un portal i l’equip baixant amb la motxilla",
+  "src": "Codi 3",
+  "ai": true
+ },
+ "s3-6": {
+  "alt": "Equip netejant la llitera a l’entrada d’urgències",
+  "src": "Codi 3",
+  "ai": true
+ },
+ "s3-7me": {
+  "alt": "Home amb una ferida a la cella fora d’un bar i un tècnic atenent-lo",
+  "src": "Codi 3",
+  "ai": true
+ },
+ "ud1-112-mon": {
+  "alt": "Mapa del món amb els telèfons d’emergències de cada país",
+  "src": "UD1",
+  "ai": false
+ },
+ "ud1-alertant": {
+  "alt": "Dona trucant amb el mòbil en un carrer amb una ambulància al fons",
+  "src": "UD1",
+  "ai": true
+ },
+ "ud1-ambulancia": {
+  "alt": "Ambulància amb les portes posteriors obertes",
+  "src": "UD1",
+  "ai": true
+ },
+ "ud1-bombers": {
+  "alt": "Bombers al costat d’un camió d’extinció",
+  "src": "UD1",
+  "ai": true
+ },
+ "ud1-cat112": {
+  "alt": "Edifici d’un centre del 112",
+  "src": "UD1",
+  "ai": true
+ },
+ "ud1-escena": {
+  "alt": "Ambulància, bombers i policia atenent una emergència al carrer",
+  "src": "UD1",
+  "ai": true
+ },
+ "ud1-flux-poster": {
+  "alt": "Fotograma del vídeo del flux d’un incident al CCE 112",
+  "src": "UD1",
+  "ai": false
+ },
+ "ud1-lsc": {
+  "alt": "Operadora atenent una videotrucada en llengua de signes",
+  "src": "UD1",
+  "ai": true
+ },
+ "ud1-my112": {
+  "alt": "Cartell de l’app My112, l’app del 112 amb geolocalització",
+  "src": "UD1 · CAT112",
+  "ai": false
+ },
+ "ud1-nau": {
+  "alt": "Bombers i sanitaris davant d’una nau industrial amb fum",
+  "src": "UD1",
+  "ai": true
+ },
+ "ud1-operador-mapa": {
+  "alt": "Operadora davant de pantalles amb mapes i fitxes d’incidents",
+  "src": "UD1",
+  "ai": true
+ },
+ "ud1-policia": {
+  "alt": "Dues agents de policia al costat d’un cotxe patrulla",
+  "src": "UD1",
+  "ai": true
+ },
+ "ud1-proteccio-civil": {
+  "alt": "Voluntaris de protecció civil atenent un acte públic",
+  "src": "UD1",
+  "ai": true
+ },
+ "ud1-radio-bomber": {
+  "alt": "Bomber parlant per ràdio en un incident nocturn",
+  "src": "UD1",
+  "ai": true
+ },
+ "ud1-regions": {
+  "alt": "Mapa de Catalunya amb les regions sanitàries",
+  "src": "UD1 · CatSalut",
+  "ai": false
+ },
+ "ud1-sala-112": {
+  "alt": "Sala d’operacions d’un centre 112 amb videowall",
+  "src": "UD1",
+  "ai": false
+ },
+ "ud1-sala": {
+  "alt": "Operadora amb auriculars en una sala de coordinació amb pantalles",
+  "src": "UD1",
+  "ai": true
+ },
+ "ud1-sig": {
+  "alt": "Sistema d’informació geogràfica en ordinador, tauleta i mòbil",
+  "src": "UD1",
+  "ai": false
+ },
+ "ud1-supervisio": {
+  "alt": "Supervisor dret darrere dels operadors d’una sala de coordinació",
+  "src": "UD1",
+  "ai": true
+ },
+ "ud1-taula-mapa": {
+  "alt": "Professionals de diversos serveis al voltant d’una taula amb un mapa digital",
+  "src": "UD1",
+  "ai": true
+ }
+}

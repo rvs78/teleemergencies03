@@ -1,0 +1,12 @@
+{
+  "name": "teleemergencies03",
+  "private": true,
+  "type": "module",
+  "description": "Torn 112 · Repàs de Teleemergències (MP0060, TES 1AA)",
+  "scripts": {
+    "check": "node tests/check.mjs",
+    "e2e": "node tests/e2e.mjs",
+    "content-map": "node scripts/content-map.mjs",
+    "serve": "python3 -m http.server 3000"
+  }
+}

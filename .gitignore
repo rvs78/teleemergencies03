@@ -1,0 +1,7 @@
+node_modules/
+video/remotion/node_modules/
+video/remotion/out/
+tests/shots/
+.env
+*.log
+.DS_Store
