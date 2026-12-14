@@ -15,6 +15,9 @@ import { buildReport } from './report.js';
 const app = $('#app');
 const TEST = new URLSearchParams(location.search).has('test');
 const INC = Object.fromEntries(INCIDENTS.map(x => [x.id, x]));
+/** Color de cada fitxa de teoria (contrast AA sobre blanc). */
+const CARD_COLORS = ['#2456F0', '#0E7C86', '#7A4FD1', '#C2410C', '#0A7F57', '#B7791F'];
+const cc = i => CARD_COLORS[i % CARD_COLORS.length];
 
 /* ================================================================ Estat */
 const fresh = (name, email) => ({
@@ -249,7 +252,8 @@ function stationScreen(stId) {
     </div>
     <p class="lead">${esc(st.lead)}</p>
     <div class="cardsdeck">
-      <nav class="cardtabs" aria-label="Fitxes de teoria">${st.cards.map((c, i) => `<button data-card="${i}" class="${s.cards[stId][i] ? 'read' : ''}">${s.cards[stId][i] ? ic('check') : `<span>${i + 1}</span>`}<em>${esc(c.title)}</em></button>`).join('')}</nav>
+      <div class="cardside"><nav class="cardtabs" aria-label="Fitxes de teoria">${st.cards.map((c, i) => `<button data-card="${i}" style="--cc:${cc(i)}" class="${s.cards[stId][i] ? 'read' : ''}"><span class="tabn">${s.cards[stId][i] ? ic('check') : i + 1}</span><em>${esc(c.title)}</em></button>`).join('')}</nav>
+      <p class="cardprog muted small"><b>${s.cards[stId].filter(Boolean).length}</b> de ${st.cards.length} fitxes enteses</p></div>
       <div id="card"></div>
     </div>
     <h2 class="sub">Reptes</h2>
@@ -264,7 +268,7 @@ function stationScreen(stId) {
     k = i; const c = st.cards[i];
     $$('.cardtabs button').forEach((b, j) => b.setAttribute('aria-current', j === i ? 'true' : 'false'));
     $('#card').innerHTML = `
-      <article class="theory">
+      <article class="theory" style="--cc:${cc(i)}">
         <div class="thimg">${figure(c.img)}${c.video ? `<button class="btn ghost small" data-video>${ic('play')} Vídeo: flux d’un incident al CCE</button>` : ''}</div>
         <div class="thbody">
           <p class="muted small">Fitxa ${i + 1} de ${st.cards.length} · ${esc(c.src)}</p>
@@ -273,7 +277,7 @@ function stationScreen(stId) {
           ${c.tip ? `<aside class="tip ${c.tip[0]}"><b>${{ consell: 'Consell d’operador', analogia: 'Analogia', compte: 'Compte!', pregunta: 'Pensa-hi' }[c.tip[0]]}</b><p>${rich(c.tip[1])}</p></aside>` : ''}
           <div class="row end">
             ${i > 0 ? `<button class="btn ghost" data-prev>${ic('back')} Anterior</button>` : ''}
-            <button class="btn" data-ok>${s.cards[stId][i] ? 'Següent' : 'Entesa'} ${ic(i < st.cards.length - 1 ? 'arrow' : 'check')}</button>
+            <button class="btn accent" data-ok>${s.cards[stId][i] ? 'Següent' : 'Entesa'} ${ic(i < st.cards.length - 1 ? 'arrow' : 'check')}</button>
           </div>
         </div>
       </article>`;
@@ -282,7 +286,8 @@ function stationScreen(stId) {
     $('[data-ok]').onclick = () => {
       const was = cardsDone(stId); s.cards[stId][i] = true; save();
       if (!was && cardsDone(stId)) { audio.sound.play('level'); toast(`${ic('check')} Fitxes llegides: el repte 1 ja és obert.`, 'ok'); return stationScreen(stId); }
-      $$('.cardtabs button')[i].classList.add('read'); $$('.cardtabs button')[i].innerHTML = `${ic('check')}<em>${esc(c.title)}</em>`;
+      $$('.cardtabs button')[i].classList.add('read'); $('.tabn', $$('.cardtabs button')[i]).innerHTML = ic('check');
+      $('.cardprog b').textContent = s.cards[stId].filter(Boolean).length;
       if (i < st.cards.length - 1) showCard(i + 1); else document.querySelector('.levels')?.scrollIntoView({ behavior: 'smooth' });
     };
   };
@@ -349,7 +354,7 @@ function levelScreen(stId, lv) {
       <button class="btn ghost small" id="back">${ic('back')} E${st.n}</button>
       <div class="lvtitle"><small>E${st.n} · ${esc(st.title)}</small><h1>Repte ${lv} · ${LEVEL_NAMES[lv - 1]}</h1></div>
       <div class="lvtools">
-        <button class="btn small" id="hint">${ic('bulb')} Pista <small>−5</small></button>
+        <button class="btn small hint" id="hint">${ic('bulb')} Pista <small>−5</small></button>
         <button class="btn ghost small" id="cards">${ic('book')} Fitxes</button>
       </div>
     </div>
@@ -412,7 +417,7 @@ function incidentScreen(id) {
     <div class="levelbar">
       <button class="btn ghost small" id="back">${ic('back')} Sala</button>
       <div class="lvtitle"><small>Cua d’incidents · ${esc(x.src)}</small><h1>${x.no} · ${esc(x.title)}</h1></div>
-      <div class="lvtools"><button class="btn small" id="hint">${ic('bulb')} Pista <small>−5</small></button></div>
+      <div class="lvtools"><button class="btn small hint" id="hint">${ic('bulb')} Pista <small>−5</small></button></div>
     </div>
     <div class="cad">
       <div class="cadfields">

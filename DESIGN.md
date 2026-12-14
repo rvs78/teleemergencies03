@@ -57,6 +57,9 @@ Alineació a l'esquerra; només les pantalles de resultat centren la nota.
 
 ## 5. Components
 
+- **Pestanyes de fitxes per colors**: cada fitxa té un color propi (blau, verd blavós, violeta, taronja, verd i ocre, tots amb contrast AA); la fitxa oberta s’omple del seu color i la targeta de teoria, les vinyetes, el consell i el botó «Entesa» el reprenen.
+- **Botons amb relleu** (com les tecles d’una consola): primari blau, secundari blanc, pista en groc SEM i, dins d’un repte, el color de l’estació.
+
 - **Fitxa de teoria**: targeta amb imatge de la presentació, 3–5 idees clau, analogia o «Consell d'operador» i referència a la diapositiva. Cal passar-les totes (botó «Entesa») per obrir el nivell 1.
 - **Fitxa de codis** (calaix lateral): pestanyes Codi 3 · INTERCO · Frases · Codi Q · Codi 10 · RS; cercador; botó d'escolta.
 - **Incident**: capçalera tipus fitxa CAD (número, hora, lloc, prioritat), àudio de la trucada o de la ràdio, vídeo de presentació, decisions ramificades amb conseqüència.

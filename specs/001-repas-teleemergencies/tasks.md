@@ -44,5 +44,8 @@ Ordenades per dependència. `[x]` = fet (cal citar l'ID al commit).
 - [x] T051 `tests/e2e.mjs` i captures
 - [x] T052 Revisió de disseny (crítica, accessibilitat, mòbil)
 
+## Fase 5b · Millores (14-12-2026)
+- [x] T053 Pestanyes de fitxes de teoria per colors, progrés de fitxes i botons amb relleu tintats pel color de l’estació
+
 ## Fase 6 · Publicació
 - [x] T060 Repositori `rvs78/teleemergencies03`, Pages i README
